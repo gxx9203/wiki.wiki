@@ -1,0 +1,1 @@
+[Linux驱动基础：msm平台，modem等framework加载](https://blog.csdn.net/loongembedded/article/details/51034694)
