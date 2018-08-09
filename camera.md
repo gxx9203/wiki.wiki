@@ -4,5 +4,6 @@
 
 [v4l2 编程接口(二) — driver](https://blog.csdn.net/g_salamander/article/details/8189893)
 
-iop4412 cameray  移植
-https://github.com/TOPEET-Develop/iTop4412_kernel_public/blob/kernel_scp/drivers/media/video/ov5640.c
+[iop4412 cameray  移植](https://github.com/TOPEET-Develop/iTop4412_kernel_public/blob/kernel_scp/drivers/media/video/ov5640.c)
+
+[qcom camera马达](https://bbs.csdn.net/topics/392028353?page=1)
