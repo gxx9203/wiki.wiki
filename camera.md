@@ -7,3 +7,6 @@
 [iop4412 cameray  移植](https://github.com/TOPEET-Develop/iTop4412_kernel_public/blob/kernel_scp/drivers/media/video/ov5640.c)
 
 [qcom camera马达](https://bbs.csdn.net/topics/392028353?page=1)
+
+camera 知识
+https://blog.csdn.net/xiashaohua/article/category/6684224
