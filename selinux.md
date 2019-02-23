@@ -4,6 +4,9 @@ https://www.jianshu.com/p/ba7c4e8cd699
 深入理解SELinux SEAndroid（第一部分）
 https://www.jianshu.com/p/ba7c4e8cd699
 
+深入理解SELinux SEAndroid（最后部分）
+https://blog.csdn.net/innost/article/details/19767621
+
 2.【SELinux学习笔记】概念
 https://www.cnblogs.com/mthoutai/p/7094436.html
 
