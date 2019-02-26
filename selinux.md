@@ -13,3 +13,7 @@ https://www.cnblogs.com/mthoutai/p/7094436.html
 Your visual how-to guide for SELinux policy enforcement
 
 https://opensource.com/business/13/11/selinux-policy-guide
+
+为 Android 8.0 添加开机启动脚本【转】
+
+https://www.cnblogs.com/zzb-Dream-90Time/p/9915468.html
